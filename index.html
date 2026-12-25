@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Portfolio d’Aymen Marrakchi, étudiant en génie informatique, développeur Full Stack et intéressé par l’automatisation IA."
+  >
+
+  <title>Aymen Marrakchi | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <!-- CSS principal -->
+  <link
+    rel="stylesheet"
+    href="css/style.css"
+  >
+</head>
+
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+
+  <header class="entete-site">
+    <nav
+      class="conteneur barre-navigation"
+      aria-label="Navigation principale"
+    >
+      <a
+        class="marque"
+        href="index.html"
+        aria-label="Accueil du portfolio d’Aymen Marrakchi"
+      >
+        Aymen<span>.</span>
+      </a>
+
+      <button
+        class="bouton-navigation"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+      >
+        <i
+          class="bi bi-list"
+          aria-hidden="true"
+        ></i>
+      </button>
+
+      <ul
+        class="menu-navigation"
+        id="primary-navigation"
+      >
+        <li>
+          <a
+            href="index.html"
+            class="actif"
+            aria-current="page"
+          >
+            Accueil
+          </a>
+        </li>
+
+        <li>
+          <a href="apropos.html">À propos</a>
+        </li>
+
+        <li>
+          <a href="parcours.html">Parcours</a>
+        </li>
+
+        <li>
+          <a href="competences.html">Compétences</a>
+        </li>
+
+        <li>
+          <a href="experiences.html">Expériences</a>
+        </li>
+
+        <li>
+          <a href="evenements.html">Événements</a>
+        </li>
+
+        <li>
+          <a href="matieres.html">Matières</a>
+        </li>
+
+        <li>
+          <a href="passions.html">Passions</a>
+        </li>
+
+        <li>
+          <a href="projets.html">Projets</a>
+        </li>
+
+        <li>
+          <a href="quiz.html">Quiz</a>
+        </li>
+
+        <li>
+          <a href="temoignage.html">Témoignage</a>
+        </li>
+
+        <li>
+          <a href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ==================== CONTENU PRINCIPAL ==================== -->
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+
+    <section class="banniere-accueil">
+      <div class="conteneur grille-banniere">
+
+        <div class="contenu-banniere">
+          <span class="petit-titre">
+            Bienvenue sur mon portfolio
+          </span>
+
+          <h1>Aymen Marrakchi</h1>
+
+          <h2>Étudiant en Génie informatique</h2>
+
+          <p>
+            <strong>Full Stack &amp; AI Automation Developer</strong>
+          </p>
+
+          <p>
+            Étudiant en génie Informatique,
+            je m’intéresse au développement d’applications Full Stack
+            et à l’automatisation basée sur l’intelligence artificielle.
+            Je développe des solutions web modernes permettant
+            d’organiser les activités, d’automatiser les tâches
+            répétitives et d’améliorer l’expérience utilisateur.
+          </p>
+
+          <div class="actions">
+            <a
+              class="bouton bouton-principal"
+              href="apropos.html"
+            >
+              <i
+                class="bi bi-person"
+                aria-hidden="true"
+              ></i>
+
+              Découvrir mon profil
+            </a>
+
+            <a
+              class="bouton bouton-contour"
+              href="projets.html"
+            >
+              <i
+                class="bi bi-grid"
+                aria-hidden="true"
+              ></i>
+
+              Voir mes projets
+            </a>
+
+           
+
+              
+            </a>
+          </div>
+
+          <div
+            class="liens-sociaux"
+            aria-label="Réseaux professionnels"
+          >
+            <a
+              href="https://www.linkedin.com/in/aymen-marrakchi/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Consulter le profil LinkedIn d’Aymen Marrakchi"
+              title="LinkedIn"
+            >
+              <i
+                class="bi bi-linkedin"
+                aria-hidden="true"
+              ></i>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Photo de profil -->
+        <div class="photo-banniere">
+          <img
+            src="images/profil/aymen-marrakchi.jpg"
+            alt="Portrait professionnel d’Aymen Marrakchi"
+            onerror="this.hidden = true; this.nextElementSibling.hidden = false;"
+          >
+
+          <div
+            class="image-attente"
+            hidden
+            aria-label="Photo de profil non disponible"
+          >
+            <i
+              class="bi bi-person-fill"
+              aria-hidden="true"
+            ></i>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==================== APPROCHE ==================== -->
+
+    <section class="section">
+      <div class="conteneur">
+
+        <header class="entete-section">
+          <span class="petit-titre">Mon approche</span>
+
+          <h2>Des solutions utiles et bien pensées</h2>
+
+          <p>
+            Du développement d’interfaces aux intégrations
+            et à l’automatisation des processus.
+          </p>
+        </header>
+
+        <div class="grille grille-4">
+
+          <article class="carte carte-resume apparition">
+            <div class="boite-icone">
+              <i
+                class="bi bi-code-slash"
+                aria-hidden="true"
+              ></i>
+            </div>
+
+            <h3>Développement Full Stack</h3>
+
+            <p>
+              Création d’applications web structurées,
+              du front-end au back-end.
+            </p>
+          </article>
+
+          <article class="carte carte-resume apparition">
+            <div class="boite-icone">
+              <i
+                class="bi bi-robot"
+                aria-hidden="true"
+              ></i>
+            </div>
+
+            <h3>Automatisation IA</h3>
+
+            <p>
+              Création de workflows connectant les services,
+              les données et l’intelligence artificielle.
+            </p>
+          </article>
+
+          <article class="carte carte-resume apparition">
+            <div class="boite-icone">
+              <i
+                class="bi bi-diagram-3"
+                aria-hidden="true"
+              ></i>
+            </div>
+
+            <h3>API et intégrations</h3>
+
+            <p>
+              Communication entre les applications,
+              les plateformes et les services externes.
+            </p>
+          </article>
+
+          <article class="carte carte-resume apparition">
+            <div class="boite-icone">
+              <i
+                class="bi bi-kanban"
+                aria-hidden="true"
+              ></i>
+            </div>
+
+            <h3>Applications de gestion</h3>
+
+            <p>
+              Développement d’outils numériques permettant
+              d’organiser les différentes activités.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== COMPÉTENCES ==================== -->
+
+    <section class="section section-secondaire">
+      <div class="conteneur">
+
+        <header class="entete-section">
+          <span class="petit-titre">Technologies</span>
+
+          <h2>Compétences principales</h2>
+
+          <p>
+            Technologies et domaines d’intérêt présentés
+            dans ce portfolio.
+          </p>
+        </header>
+
+        <div
+          class="liste-pastilles"
+          style="justify-content: center;"
+        >
+          <span class="pastille">HTML5</span>
+          <span class="pastille">CSS3</span>
+          <span class="pastille">JavaScript</span>
+          <span class="pastille">Angular</span>
+          <span class="pastille">Angular Material</span>
+          <span class="pastille">Java</span>
+          <span class="pastille">Spring Boot</span>
+          <span class="pastille">REST API</span>
+          <span class="pastille">SQL</span>
+          <span class="pastille">Git</span>
+          <span class="pastille">GitHub</span>
+          <span class="pastille">n8n</span>
+          <span class="pastille">Intelligence artificielle</span>
+        </div>
+
+        <div
+          class="actions texte-centre"
+          style="justify-content: center;"
+        >
+          <a
+            class="bouton bouton-principal"
+            href="competences.html"
+          >
+            <i
+              class="bi bi-laptop"
+              aria-hidden="true"
+            ></i>
+
+            Toutes mes compétences
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    
+    <!-- ==================== CONTACT CTA ==================== -->
+
+    <section class="section section-secondaire">
+      <div class="conteneur texte-centre">
+
+        <h2 class="titre-section">
+          Un projet ou une question ?
+        </h2>
+
+        <p class="introduction">
+          N’hésitez pas à consulter la page de contact
+          pour découvrir les différents moyens de communication.
+        </p>
+
+        <a
+          class="bouton bouton-principal"
+          href="contact.html"
+        >
+          <i
+            class="bi bi-envelope"
+            aria-hidden="true"
+          ></i>
+
+          Me contacter
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== PIED DE PAGE ==================== -->
+
+  <footer class="pied-page">
+    <div class="conteneur">
+
+      <div class="grille-pied-page">
+
+        <div>
+          <h2>Aymen Marrakchi</h2>
+
+          <p>Étudiant en Génie informatique</p>
+
+          <p>
+            Institut International de Technologie · Tunisie
+          </p>
+        </div>
+
+        <div>
+          <h3>Navigation rapide</h3>
+
+          <div class="liens-pied-page">
+            <a href="apropos.html">À propos</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="projets.html">Projets</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Réseaux</h3>
+
+          <div class="reseaux-pied-page">
+            <a
+              href="https://www.linkedin.com/in/aymen-marrakchi/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Consulter le profil LinkedIn d’Aymen Marrakchi"
+              title="LinkedIn"
+            >
+              <i
+                class="bi bi-linkedin"
+                aria-hidden="true"
+              ></i>
+            </a>
+
+            <a
+              href="https://github.com/Aymen-Marrakchi"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Consulter le profil GitHub d’Aymen Marrakchi"
+              title="GitHub"
+            >
+              <i
+                class="bi bi-github"
+                aria-hidden="true"
+              ></i>
+            </a>
+
+            <a
+              href="mailto:marrakchiaymen1@gmail.com"
+              aria-label="Envoyer un e-mail à Aymen Marrakchi"
+              title="E-mail"
+            >
+              <i
+                class="bi bi-envelope"
+                aria-hidden="true"
+              ></i>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+
+      <p class="droits-auteur">
+        © <span data-year></span> Aymen Marrakchi.
+        Tous droits réservés.
+      </p>
+
+    </div>
+  </footer>
+
+
+  <!-- ==================== RETOUR EN HAUT ==================== -->
+
+  <button
+    class="retour-haut"
+    id="back-to-top"
+    type="button"
+    aria-label="Retour en haut de la page"
+  >
+    <i
+      class="bi bi-arrow-up"
+      aria-hidden="true"
+    ></i>
+  </button>
+
+
+  <!-- JavaScript principal -->
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

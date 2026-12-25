@@ -1,0 +1,2207 @@
+/* ==========================================================
+   PORTFOLIO AY​MEN MARRAKCHI
+   FICHIER CSS PRINCIPAL
+========================================================== */
+
+
+/* ==========================================================
+   PARTIE 01 : VARIABLES ET COULEURS
+========================================================== */
+
+:root {
+    --navy: #0f172a;
+    --navy-light: #1e293b;
+    --blue: #2563eb;
+    --blue-dark: #1d4ed8;
+    --cyan: #06b6d4;
+    --white: #ffffff;
+    --light: #f1f5f9;
+    --gray: #64748b;
+    --text: #334155;
+    --success: #16a34a;
+    --warning: #f59e0b;
+    --danger: #dc2626;
+
+    --radius: 18px;
+    --shadow: 0 12px 32px rgba(15, 23, 42, 0.09);
+}
+
+
+/* ==========================================================
+   PARTIE 02 : RESET ET STYLES GLOBAUX
+========================================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    color: var(--text);
+    background: var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    border: none;
+}
+
+ul {
+    margin-top: 0;
+}
+
+::selection {
+    color: var(--white);
+    background: var(--blue);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   PARTIE 03 : CONTAINER ET SECTIONS COMMUNES
+========================================================== */
+
+.conteneur {
+    width: min(1120px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+.section {
+    padding: 76px 0;
+}
+
+.section-secondaire {
+    background: var(--light);
+}
+
+.entete-section {
+    max-width: 700px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.entete-section h2,
+.titre-section {
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-size: clamp(1.7rem, 3vw, 2.35rem);
+    line-height: 1.25;
+}
+
+.entete-section p {
+    margin: 0;
+    color: var(--gray);
+}
+
+.petit-titre {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: var(--blue);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.introduction {
+    color: var(--gray);
+    font-size: 1.08rem;
+}
+
+.texte-discret {
+    color: var(--gray);
+}
+
+.texte-centre {
+    text-align: center;
+}
+
+.groupe-vertical {
+    display: grid;
+    gap: 18px;
+}
+
+.grille {
+    display: grid;
+    gap: 22px;
+}
+
+.grille-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grille-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grille-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.note-info {
+    padding: 15px 18px;
+    border-left: 4px solid var(--warning);
+    border-radius: 10px;
+    color: #713f12;
+    background: #fffbeb;
+}
+
+
+/* ==========================================================
+   PARTIE 04 : COMPOSANTS COMMUNS
+   Cartes, badges, boutons et images
+========================================================== */
+
+.carte {
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carte:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(15, 23, 42, 0.13);
+}
+
+.carte h3 {
+    margin: 12px 0 8px;
+    color: var(--navy);
+    font-size: 1.15rem;
+    line-height: 1.4;
+}
+
+.carte p {
+    margin: 0 0 12px;
+}
+
+.boite-icone {
+    display: grid;
+    width: 52px;
+    height: 52px;
+    place-items: center;
+    border-radius: 15px;
+    color: var(--blue);
+    background: #eff6ff;
+    font-size: 1.35rem;
+}
+
+.liste-pastilles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.pastille {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border-radius: 99px;
+    color: #1e40af;
+    background: #eff6ff;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.liste-points {
+    padding-left: 20px;
+    margin: 12px 0;
+}
+
+.liste-points li {
+    margin: 4px 0;
+}
+
+.cadre-media {
+    overflow: hidden;
+    min-height: 180px;
+    border-radius: 14px;
+    background: var(--light);
+}
+
+.cadre-media img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cadre-media .image-attente {
+    height: 190px;
+}
+
+.image-attente,
+.image-remplacement {
+    display: grid;
+    min-height: 180px;
+    place-items: center;
+    border-radius: 14px;
+    color: #bfdbfe;
+    background: linear-gradient(
+        135deg,
+        var(--navy),
+        var(--blue),
+        var(--cyan)
+    );
+    font-size: 2rem;
+}
+
+.image-remplacement {
+    display: grid !important;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+
+/* ==========================================================
+   PARTIE 05 : BOUTONS COMMUNS
+========================================================== */
+
+.bouton {
+    display: inline-flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.bouton:hover {
+    transform: translateY(-2px);
+}
+
+.bouton-principal {
+    color: var(--white);
+    background: var(--blue);
+}
+
+.bouton-principal:hover {
+    background: var(--blue-dark);
+}
+
+.bouton-contour {
+    border-color: #cbd5e1;
+    color: var(--navy);
+    background: transparent;
+}
+
+.bouton-contour:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+}
+
+.bouton-clair {
+    color: var(--navy);
+    background: var(--white);
+}
+
+
+/* ==========================================================
+   PARTIE 06 : NAVIGATION
+   Toutes les pages
+========================================================== */
+
+.entete-site {
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    color: var(--white);
+    background: rgba(15, 23, 42, 0.97);
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.16);
+    backdrop-filter: blur(12px);
+}
+
+.barre-navigation {
+    display: flex;
+    min-height: 74px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.marque {
+    flex: 0 0 auto;
+    color: var(--white);
+    font-size: 1.03rem;
+    font-weight: 700;
+}
+
+.marque span {
+    color: var(--cyan);
+}
+
+.bouton-navigation {
+    display: none;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    color: var(--white);
+    background: transparent;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.menu-navigation {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 3px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-navigation li {
+    flex-shrink: 0;
+}
+
+.menu-navigation a {
+    display: block;
+    padding: 9px 8px;
+    border-radius: 8px;
+    color: #cbd5e1;
+    font-size: 0.76rem;
+    white-space: nowrap;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.menu-navigation a:hover,
+.menu-navigation a.actif {
+    color: var(--white);
+    background: #334155;
+}
+
+
+/* ==========================================================
+   PARTIE 07 : BANNIÈRE DES PAGES
+   Toutes les pages secondaires
+========================================================== */
+
+.banniere-page {
+    padding: 56px 0;
+    color: var(--white);
+    background: linear-gradient(
+        120deg,
+        var(--navy),
+        #1d4ed8 75%,
+        var(--cyan)
+    );
+}
+
+.banniere-page h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.banniere-page p {
+    max-width: 760px;
+    margin: 0;
+    color: #dbeafe;
+}
+
+.fil-ariane {
+    color: #bfdbfe;
+    font-size: 0.9rem;
+}
+
+
+/* ==========================================================
+   PARTIE 08 : PAGE ACCUEIL
+   Fichier : index.html
+========================================================== */
+
+.banniere-accueil {
+    position: relative;
+    overflow: hidden;
+    padding: 88px 0;
+    color: var(--white);
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(6, 182, 212, 0.25),
+            transparent 28%
+        ),
+        linear-gradient(
+            125deg,
+            var(--navy),
+            #172554 66%,
+            #0e7490
+        );
+}
+
+.grille-banniere {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.banniere-accueil h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    line-height: 1.12;
+}
+
+.banniere-accueil h2 {
+    margin: 0 0 8px;
+    color: #bae6fd;
+    font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+}
+
+.banniere-accueil p {
+    max-width: 690px;
+    color: #dbeafe;
+}
+
+.banniere-accueil .petit-titre {
+    color: #67e8f9;
+}
+
+.photo-banniere {
+    width: min(320px, 100%);
+    aspect-ratio: 1;
+    justify-self: center;
+    overflow: hidden;
+    border: 5px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.photo-banniere img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.photo-banniere .image-attente,
+.photo-banniere .image-remplacement {
+    height: 100%;
+    min-height: 0;
+    border-radius: 50%;
+}
+
+.liens-sociaux {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.liens-sociaux a {
+    display: inline-grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    color: var(--white);
+    font-size: 1.1rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.liens-sociaux a:hover {
+    background: var(--blue);
+    transform: translateY(-2px);
+}
+
+.banniere-accueil .bouton-contour {
+    border-color: rgba(255, 255, 255, 0.55);
+    color: var(--white);
+}
+
+.banniere-accueil .bouton-contour:hover {
+    border-color: var(--white);
+    color: var(--navy);
+    background: var(--white);
+}
+
+.carte-resume {
+    height: 100%;
+}
+
+
+/* ==========================================================
+   PARTIE 09 : PAGE À PROPOS
+   Fichier : apropos.html
+========================================================== */
+
+.disposition-apropos {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+    gap: 32px;
+}
+
+.carte-profil {
+    overflow: hidden;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.image-carte-profil {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    min-height: 300px;
+    overflow: hidden;
+    border-radius: 14px;
+    background: var(--light);
+}
+
+.image-carte-profil img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.image-carte-profil .image-attente,
+.image-carte-profil .image-remplacement {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    border-radius: 14px;
+}
+
+.contenu-carte-profil {
+    padding-top: 18px;
+}
+
+.contenu-carte-profil h2,
+.contenu-carte-profil h3 {
+    margin: 0 0 6px;
+    color: var(--navy);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.15;
+}
+
+.contenu-carte-profil p {
+    margin: 0 0 14px;
+    color: var(--gray);
+    font-size: 1.05rem;
+}
+
+.contenu-carte-profil .liste-pastilles {
+    margin-top: 10px;
+}
+
+.liste-infos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.element-info {
+    padding: 12px;
+    border-radius: 10px;
+    background: var(--light);
+}
+
+.element-info strong {
+    display: block;
+    color: var(--navy);
+    font-size: 0.88rem;
+}
+
+
+/* ==========================================================
+   PARTIE 10 : PAGE PARCOURS
+   Fichier : parcours.html
+========================================================== */
+
+.section-parcours {
+    background: #f8fafc;
+}
+
+/* Timeline du parcours */
+
+.parcours-etudes {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.parcours-etudes::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 200px;
+    width: 4px;
+    background: #bfdbfe;
+    border-radius: 10px;
+}
+
+.parcours-etudes .carte-etudes {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+    padding: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.parcours-etudes .date-etudes {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin: 0;
+    padding-top: 35px;
+    color: var(--blue);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.parcours-etudes .contenu-etudes {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    min-width: 0;
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.parcours-etudes .contenu-etudes:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(15, 23, 42, 0.12);
+}
+
+.parcours-etudes .icone-etudes {
+    display: grid;
+    place-items: center;
+    flex: 0 0 70px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #14b8a6;
+    color: var(--navy);
+    font-size: 1.8rem;
+}
+
+.parcours-etudes .texte-etudes {
+    min-width: 0;
+    flex: 1;
+}
+
+.parcours-etudes .texte-etudes h3 {
+    margin: 12px 0 8px;
+    color: var(--navy);
+    font-size: 1.4rem;
+    line-height: 1.4;
+}
+
+.parcours-etudes .texte-etudes h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-size: 1rem;
+}
+
+.parcours-etudes .texte-etudes p {
+    margin: 0 0 12px;
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.parcours-etudes .statut-etudes {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 99px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.parcours-etudes .statut-actuel {
+    color: #1d4ed8;
+    background: #dbeafe;
+}
+
+.parcours-etudes .statut-obtenu {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.parcours-etudes .etiquettes-etudes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 16px;
+}
+
+.parcours-etudes .etiquettes-etudes span {
+    padding: 6px 12px;
+    border-radius: 99px;
+    color: var(--navy);
+    background: #e2e8f0;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Ancienne timeline, conservée pour compatibilité */
+
+.chronologie {
+    position: relative;
+    max-width: 850px;
+    margin: 0 auto;
+    padding-left: 30px;
+}
+
+.chronologie::before {
+    position: absolute;
+    top: 5px;
+    bottom: 5px;
+    left: 8px;
+    width: 2px;
+    background: #bfdbfe;
+    content: "";
+}
+
+.element-chronologie {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.element-chronologie::before {
+    position: absolute;
+    top: 25px;
+    left: -28px;
+    width: 14px;
+    height: 14px;
+    border: 3px solid var(--white);
+    border-radius: 50%;
+    background: var(--blue);
+    box-shadow: 0 0 0 2px #bfdbfe;
+    content: "";
+}
+
+.date-chronologie {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+/* Bouton diplôme */
+
+.bouton-voir-diplome {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 20px;
+    padding: 10px 18px;
+    border: 2px solid var(--cyan);
+    border-radius: 10px;
+    color: #0e7490;
+    background: var(--white);
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.bouton-voir-diplome:hover {
+    color: var(--white);
+    background: #0e7490;
+}
+/* ==================================================
+   VIDÉO REMISE DE DIPLÔME
+================================================== */
+
+.video-diplome {
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    background: #f8fafc;
+}
+
+.video-diplome h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.video-diplome h4 i {
+    color: var(--blue);
+    font-size: 1.3rem;
+}
+
+.video-diplome p {
+    margin: 0 0 16px;
+    color: var(--gray);
+    line-height: 1.7;
+}
+
+/* Vidéo de remise du diplôme */
+
+.video-diplome video {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    max-height: 550px;
+    aspect-ratio: 9 / 16;
+
+    margin: 20px auto 0;
+
+    border-radius: 14px;
+    background: #000000;
+
+    object-fit: contain;
+
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+/* ================= VIDÉO REMISE DE DIPLÔME ================= */
+
+.action-diplome {
+    margin-top: 22px;
+}
+
+.bouton-voir-video-diplome {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border: 2px solid var(--cyan);
+    border-radius: 10px;
+    color: #0e7490;
+    background: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.bouton-voir-video-diplome:hover {
+    color: white;
+    background: #0e7490;
+}
+
+/* Fenêtre vidéo */
+
+.fenetre-diplome {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.fenetre-diplome:not([hidden]) {
+    display: flex;
+}
+
+.fond-fenetre-diplome {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.88);
+}
+
+.contenu-fenetre-diplome {
+    position: relative;
+    z-index: 1;
+    width: min(420px, 100%);
+    padding: 12px;
+    border-radius: 18px;
+    background: white;
+}
+
+.contenu-fenetre-diplome video {
+    display: block;
+    width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 12px;
+    background: black;
+}
+
+.fermer-diplome {
+    position: absolute;
+    z-index: 2;
+    top: -15px;
+    right: -15px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: white;
+    background: var(--blue);
+    cursor: pointer;
+}
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .video-diplome video {
+        width: 100%;
+        max-width: 280px;
+        max-height: 500px;
+    }
+
+}
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .video-diplome {
+        padding: 12px;
+    }
+
+    .video-diplome h4 {
+        font-size: 1rem;
+    }
+
+    .video-diplome video {
+        max-height: 300px;
+    }
+
+}
+
+
+
+
+
+/* ==========================================================
+   PARTIE 11 : PAGE COMPÉTENCES
+   Fichier : competences.html
+========================================================== */
+
+.carte-competence {
+    height: 100%;
+}
+
+.carte-competence .boite-icone {
+    margin-bottom: 12px;
+}
+
+.carte-competence ul {
+    padding-left: 19px;
+    margin-bottom: 0;
+}
+
+.carte-competence li {
+    margin: 5px 0;
+}
+
+.progression-competence {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+    color: var(--gray);
+    font-size: 0.82rem;
+}
+
+.progression-competence progress {
+    width: 100%;
+    height: 9px;
+    border: 0;
+    border-radius: 99px;
+    accent-color: var(--blue);
+}
+
+.progression-competence progress::-webkit-progress-bar {
+    border-radius: 99px;
+    background: #e2e8f0;
+}
+
+.progression-competence progress::-webkit-progress-value {
+    border-radius: 99px;
+    background: linear-gradient(90deg, var(--blue), var(--cyan));
+}
+
+.progression-competence progress::-moz-progress-bar {
+    border-radius: 99px;
+    background: linear-gradient(90deg, var(--blue), var(--cyan));
+}
+
+
+/* ==========================================================
+   PARTIE 12 : PAGE EXPÉRIENCES
+   Fichier : experiences.html
+========================================================== */
+
+.intro-experiences {
+    padding-bottom: 35px;
+}
+
+.texte-intro-experiences {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--gray);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.experience {
+    padding-top: 35px;
+    background: #f8fafc;
+}
+
+.liste-experiences {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.liste-experiences .carte-experience {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 35px;
+    align-items: start;
+}
+
+.date-experience {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 30px;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.details-experience {
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.type-experience {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 6px 14px;
+    border-radius: 99px;
+    color: #1d4ed8;
+    background: #dbeafe;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.details-experience h2 {
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-size: 1.5rem;
+    line-height: 1.4;
+}
+
+.details-experience h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 20px;
+    color: var(--blue-dark);
+    font-size: 1.1rem;
+}
+
+.details-experience h4 {
+    margin: 20px 0 12px;
+    color: var(--navy);
+    font-size: 1.1rem;
+}
+
+.infos-experience {
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: var(--light);
+}
+
+.infos-experience p {
+    margin: 5px 0;
+}
+
+.description-experience {
+    margin: 20px 0;
+    line-height: 1.9;
+}
+
+.taches-experience {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.taches-experience li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.taches-experience i {
+    flex-shrink: 0;
+    margin-top: 4px;
+    color: var(--success);
+}
+
+.etiquettes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+.etiquettes span {
+    padding: 6px 12px;
+    border-radius: 99px;
+    color: #1e40af;
+    background: #eff6ff;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.lien-experience {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    color: var(--blue);
+    font-weight: 700;
+}
+
+.lien-experience:hover {
+    color: var(--blue-dark);
+}
+
+.lien-experience i {
+    transition: transform 0.2s ease;
+}
+
+.lien-experience:hover i {
+    transform: translateX(5px);
+}
+
+/* Compétences acquises */
+
+.section-competences-acquises {
+    background: var(--white);
+}
+
+.conteneur-competences-acquises {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.carte-competence-acquise {
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: transform 0.25s ease;
+}
+
+.carte-competence-acquise:hover {
+    transform: translateY(-5px);
+}
+
+.carte-competence-acquise > i {
+    display: inline-grid;
+    width: 60px;
+    height: 60px;
+    place-items: center;
+    border-radius: 16px;
+    color: var(--blue);
+    background: #eff6ff;
+    font-size: 1.8rem;
+}
+
+.carte-competence-acquise h3 {
+    margin: 15px 0 10px;
+    color: var(--navy);
+    font-size: 1.1rem;
+}
+
+.carte-competence-acquise p {
+    margin: 0;
+    color: var(--gray);
+    font-size: 0.92rem;
+}
+
+
+/* ==========================================================
+   PARTIE 13 : PAGE ÉVÉNEMENTS
+   Fichier : evenements.html
+========================================================== */
+
+/* ==========================================================
+   PARTIE 13 : PAGE ÉVÉNEMENTS
+   Fichier : evenements.html
+========================================================== */
+
+.carte-evenement {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+}
+
+.carte-evenement .boite-icone {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 8px;
+    border-radius: 16px;
+    color: var(--blue);
+    background: #eff6ff;
+    font-size: 1.6rem;
+}
+
+.carte-evenement h2 {
+    margin: 5px 0;
+    color: var(--navy);
+    font-size: 1.25rem;
+    line-height: 1.4;
+}
+
+.carte-evenement .pastille {
+    align-self: flex-start;
+}
+
+.infos-evenement {
+    color: var(--gray);
+    font-size: 0.88rem;
+}
+
+.infos-evenement span {
+    display: block;
+}
+
+.carte-evenement .note-info {
+    margin-top: auto;
+    font-size: 0.85rem;
+}
+
+/* ==========================================================
+   PARTIE 14 : PAGE MATIÈRES
+   Fichier : matieres.html
+========================================================== */
+
+.carte-matiere {
+    height: 100%;
+}
+
+.carte-matiere details {
+    margin-top: 10px;
+}
+
+.carte-matiere summary {
+    color: var(--blue);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* ==========================================================
+   PARTIE 15 : PAGE PASSIONS
+   Fichier : passions.html
+========================================================== */
+
+.carte-passion .cadre-media {
+    margin-bottom: 14px;
+}
+
+
+/* ==========================================================
+   PARTIE 16 : PAGE PROJETS
+   Fichier : projets.html
+========================================================== */
+
+.carte-projet {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.carte-projet .contenu-projet {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.carte-projet .cadre-media {
+    width: 100%;
+    min-height: 190px;
+    margin: -4px -4px 15px;
+}
+
+.carte-projet .cadre-media img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.carte-projet .cadre-media .image-attente {
+    width: 100%;
+    height: 190px;
+}
+
+.carte-projet h2 {
+    margin: 12px 0;
+    color: var(--navy);
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+.carte-projet h3 {
+    margin-top: 0;
+}
+
+.carte-projet .liste-points {
+    margin-bottom: 18px;
+}
+
+.carte-projet .liste-pastilles {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.carte-projet .actions-projet {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+    padding-top: 14px;
+}
+
+.actions-projet .bouton {
+    min-height: 38px;
+    padding: 7px 11px;
+    font-size: 0.82rem;
+}
+
+.message-lien-projet {
+    min-height: 1.2em;
+    margin-top: 10px;
+    color: var(--blue);
+    font-size: 0.85rem;
+}
+
+/* Filtres des projets et événements */
+
+.barre-filtres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 0 30px;
+}
+
+.bouton-filtre {
+    padding: 9px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 99px;
+    color: var(--text);
+    background: var(--white);
+    cursor: pointer;
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.bouton-filtre:hover,
+.bouton-filtre.actif {
+    border-color: var(--blue);
+    color: var(--white);
+    background: var(--blue);
+}
+
+
+/* ==========================================================
+   PARTIE 17 : PAGE QUIZ
+   Fichier : quiz.html
+========================================================== */
+
+.question-quiz {
+    margin-bottom: 18px;
+}
+
+.question-quiz legend {
+    margin-bottom: 8px;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.choix-quiz {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.choix-quiz:hover {
+    background: var(--light);
+}
+
+.choix-quiz input {
+    margin-top: 6px;
+    accent-color: var(--blue);
+}
+
+.choix-quiz.bonne-reponse {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.choix-quiz.mauvaise-reponse {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.question-quiz.sans-reponse {
+    border-color: var(--danger);
+}
+
+.resultat-quiz {
+    margin-top: 24px;
+}
+
+.resultat-quiz h2 {
+    margin-top: 0;
+    color: var(--navy);
+}
+
+
+/* ==========================================================
+   PARTIE 18 : PAGE TÉMOIGNAGE
+   Fichier : temoignage.html
+========================================================== */
+
+.carte-temoignage {
+    position: relative;
+    padding: 34px;
+    border-left: 5px solid var(--cyan);
+    background: var(--light);
+}
+
+.carte-temoignage blockquote {
+    margin: 0;
+    color: var(--navy);
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    font-style: italic;
+}
+
+
+/* ==========================================================
+   PARTIE 19 : PAGE CONTACT
+   Fichier : contact.html
+========================================================== */
+
+.disposition-contact {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 28px;
+    align-items: start;
+}
+
+#contact-form {
+    padding: clamp(24px, 4vw, 38px);
+    border-color: #dbeafe;
+    background: linear-gradient(145deg, #ffffff 0%, #f8fbff 100%);
+    box-shadow: 0 18px 44px rgba(15, 23, 42, 0.1);
+}
+
+#contact-form h2 {
+    margin: 0 0 8px;
+    color: var(--navy);
+    font-size: clamp(1.55rem, 2.5vw, 1.9rem);
+    line-height: 1.25;
+}
+
+#contact-form .description-formulaire {
+    margin: 0 0 24px;
+    color: var(--gray);
+    font-size: 0.95rem;
+}
+
+#form-status:empty {
+    display: none;
+}
+
+.grille-formulaire {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 16px;
+}
+
+.champ-formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.champ-formulaire.pleine-largeur {
+    grid-column: 1 / -1;
+}
+
+.champ-formulaire label {
+    color: var(--navy);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.champ-formulaire input,
+.champ-formulaire textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 14px;
+    border: 1px solid #d5deea;
+    border-radius: 12px;
+    color: var(--text);
+    background: #f8fafc;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.champ-formulaire textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.champ-formulaire .ligne-case {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-weight: 400;
+}
+
+.champ-formulaire .ligne-case input[type="checkbox"] {
+    flex: 0 0 18px;
+    width: 18px;
+    min-height: 18px;
+    height: 18px;
+    margin: 4px 0 0;
+    padding: 0;
+    accent-color: var(--blue);
+}
+
+.champ-formulaire .ligne-case span {
+    color: var(--gray);
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+.champ-formulaire input:hover,
+.champ-formulaire textarea:hover {
+    border-color: #94a3b8;
+}
+
+.champ-formulaire input:focus,
+.champ-formulaire textarea:focus {
+    border-color: var(--blue);
+    outline: none;
+    background: var(--white);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.champ-formulaire .invalide {
+    border-color: var(--danger);
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+.erreur-champ {
+    min-height: 1.2em;
+    color: var(--danger);
+    font-size: 0.85rem;
+}
+
+.succes-formulaire {
+    padding: 14px;
+    border-radius: 9px;
+    color: #166534;
+    background: #dcfce7;
+}
+
+.resume-erreurs-formulaire {
+    color: var(--danger);
+}
+
+#contact-form button[type="submit"] {
+    width: 100%;
+    min-height: 52px;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+}
+
+#contact-form button[type="submit"]:hover {
+    box-shadow: 0 11px 22px rgba(37, 99, 235, 0.27);
+}
+
+#contact-form .texte-discret {
+    margin: 10px 0 0;
+    text-align: center;
+    font-size: 0.82rem;
+}
+
+
+/* ==========================================================
+   PARTIE 20 : FOOTER
+   Toutes les pages
+========================================================== */
+
+.pied-page {
+    padding: 42px 0 20px;
+    color: #cbd5e1;
+    background: var(--navy);
+}
+
+.grille-pied-page {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 30px;
+}
+
+.pied-page h2,
+.pied-page h3 {
+    margin: 0 0 12px;
+    color: var(--white);
+    font-size: 1.05rem;
+}
+
+.liens-pied-page {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 14px;
+}
+
+.liens-pied-page a:hover,
+.pied-page a:hover {
+    color: #67e8f9;
+}
+
+.reseaux-pied-page {
+    display: flex;
+    gap: 14px;
+}
+
+.reseaux-pied-page a {
+    font-size: 1.3rem;
+}
+
+.droits-auteur {
+    margin: 26px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid #334155;
+    text-align: center;
+    font-size: 0.88rem;
+}
+
+
+/* ==========================================================
+   PARTIE 21 : BOUTON RETOUR EN HAUT
+   Toutes les pages
+========================================================== */
+
+.retour-haut {
+    position: fixed;
+    z-index: 900;
+    right: 20px;
+    bottom: 20px;
+    display: grid;
+    width: 46px;
+    height: 46px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    color: var(--white);
+    background: var(--blue);
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 0.2s ease,
+        visibility 0.2s ease,
+        transform 0.2s ease;
+}
+
+.retour-haut:hover {
+    background: var(--blue-dark);
+    transform: translateY(-3px);
+}
+
+.retour-haut.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ==========================================================
+   PARTIE 22 : ANIMATIONS
+   Toutes les pages
+========================================================== */
+
+.apparition {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+        opacity 0.55s ease,
+        transform 0.55s ease;
+}
+
+.apparition.apparait {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .apparition {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* ==========================================================
+   PARTIE 23 : RESPONSIVE NAVIGATION
+========================================================== */
+
+@media (max-width: 1250px) {
+
+    .bouton-navigation {
+        display: inline-grid;
+        place-items: center;
+    }
+
+    .menu-navigation {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        max-height: calc(100vh - 74px);
+        overflow-y: auto;
+        padding: 12px 20px 20px;
+        background: var(--navy);
+        box-shadow: 0 12px 18px rgba(15, 23, 42, 0.18);
+    }
+
+    .menu-navigation.ouvert {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .menu-navigation a {
+        padding: 11px;
+        font-size: 0.88rem;
+    }
+}
+
+
+/* ==========================================================
+   PARTIE 24 : RESPONSIVE TABLETTE
+========================================================== */
+
+@media (max-width: 992px) {
+
+    .grille-4,
+    .conteneur-competences-acquises {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .image-carte-profil {
+        height: 280px;
+        min-height: 280px;
+    }
+
+    /* Parcours */
+
+    .parcours-etudes::before {
+        left: 150px;
+    }
+
+    .parcours-etudes .carte-etudes {
+        grid-template-columns: 130px minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    .parcours-etudes .contenu-etudes {
+        padding: 25px;
+        gap: 18px;
+    }
+
+    .parcours-etudes .icone-etudes {
+        flex-basis: 55px;
+        width: 55px;
+        height: 55px;
+        font-size: 1.4rem;
+    }
+
+    /* Expériences */
+
+    .liste-experiences .carte-experience {
+        grid-template-columns: 140px minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .details-experience {
+        padding: 25px;
+    }
+}
+
+
+/* ==========================================================
+   PARTIE 25 : RESPONSIVE PETITE TABLETTE
+========================================================== */
+
+@media (max-width: 768px) {
+
+    .section {
+        padding: 58px 0;
+    }
+
+    .banniere-accueil {
+        padding: 64px 0;
+    }
+
+    .grille-banniere,
+    .disposition-apropos,
+    .disposition-contact {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-banniere {
+        width: 230px;
+    }
+
+    .grille-3,
+    .grille-pied-page {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .carte-profil {
+        max-width: 520px;
+        margin-inline: auto;
+    }
+
+    .image-carte-profil {
+        height: 320px;
+        min-height: 320px;
+    }
+
+    .menu-navigation.ouvert {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Parcours */
+
+    .parcours-etudes {
+        gap: 25px;
+        padding-left: 25px;
+    }
+
+    .parcours-etudes::before {
+        left: 7px;
+        width: 3px;
+    }
+
+    .parcours-etudes .carte-etudes {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .parcours-etudes .date-etudes {
+        justify-content: flex-start;
+        padding-top: 0;
+    }
+
+    .parcours-etudes .contenu-etudes {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .parcours-etudes .icone-etudes {
+        flex: 0 0 48px;
+        width: 48px;
+        height: 48px;
+        font-size: 1.2rem;
+    }
+
+    .parcours-etudes .texte-etudes h3 {
+        font-size: 1.2rem;
+    }
+
+    .parcours-etudes .texte-etudes h4 {
+        font-size: 0.95rem;
+        flex-wrap: wrap;
+    }
+
+    /* Expériences */
+
+    .liste-experiences .carte-experience {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .date-experience {
+        padding-top: 0;
+    }
+
+    .details-experience {
+        padding: 22px;
+    }
+
+    .details-experience h2 {
+        font-size: 1.3rem;
+    }
+}
+
+
+/* ==========================================================
+   PARTIE 26 : RESPONSIVE MOBILE
+========================================================== */
+
+@media (max-width: 576px) {
+
+    .conteneur {
+        width: min(100% - 30px, 1120px);
+    }
+
+    .section {
+        padding: 46px 0;
+    }
+
+    .barre-navigation {
+        min-height: 66px;
+    }
+
+    .menu-navigation {
+        max-height: calc(100vh - 66px);
+    }
+
+    .menu-navigation.ouvert {
+        grid-template-columns: 1fr;
+    }
+
+    .grille-2,
+    .grille-3,
+    .grille-4,
+    .grille-formulaire,
+    .liste-infos,
+    .grille-pied-page,
+    .conteneur-competences-acquises {
+        grid-template-columns: 1fr;
+    }
+
+    .banniere-accueil {
+        padding: 42px 0;
+    }
+
+    .banniere-accueil h1 {
+        font-size: 2.25rem;
+    }
+
+    .grille-banniere {
+        gap: 22px;
+    }
+
+    .photo-banniere {
+        width: 170px;
+    }
+
+    .actions {
+        align-items: stretch;
+    }
+
+    .actions .bouton {
+        width: 100%;
+    }
+
+    .carte {
+        padding: 19px;
+    }
+
+    .champ-formulaire.pleine-largeur {
+        grid-column: auto;
+    }
+
+    /* À propos */
+
+    .carte-profil {
+        padding: 16px;
+    }
+
+    .image-carte-profil {
+        height: 245px;
+        min-height: 245px;
+    }
+
+    .image-carte-profil img {
+        object-position: center top;
+    }
+
+    .contenu-carte-profil h2,
+    .contenu-carte-profil h3 {
+        font-size: 1.8rem;
+    }
+
+    .contenu-carte-profil p {
+        font-size: 0.95rem;
+    }
+
+    /* Parcours */
+
+    .parcours-etudes .contenu-etudes {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .parcours-etudes .icone-etudes {
+        flex: none;
+    }
+
+    .parcours-etudes .texte-etudes h3 {
+        font-size: 1.1rem;
+    }
+
+    .parcours-etudes .etiquettes-etudes span {
+        font-size: 0.75rem;
+    }
+
+    .carte-certification {
+        flex-direction: column;
+    }
+
+    /* Expériences */
+
+    .details-experience {
+        padding: 18px;
+    }
+
+    .details-experience h2 {
+        font-size: 1.2rem;
+    }
+
+    .details-experience h3 {
+        flex-wrap: wrap;
+    }
+
+    .infos-experience {
+        padding: 12px 15px;
+    }
+
+    /* Projets */
+
+    .carte-projet h2 {
+        font-size: 1.15rem;
+    }
+
+    .actions-projet {
+        flex-direction: column;
+    }
+
+    .actions-projet .bouton {
+        width: 100%;
+    }
+
+    /* Fenêtre diplôme */
+
+    .fenetre-diplome {
+        padding: 12px;
+    }
+
+    .fenetre-diplome .entete-fenetre {
+        padding: 12px 16px;
+    }
+
+    .fenetre-diplome .contenu-fenetre {
+        padding: 12px;
+    }
+}

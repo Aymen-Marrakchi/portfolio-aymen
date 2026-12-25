@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Événements, formations et activités technologiques d'Aymen Marrakchi."
+    >
+
+    <meta name="author" content="Aymen Marrakchi">
+
+    <title>Événements | Aymen Marrakchi</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ===================== NAVIGATION ===================== -->
+
+    <header class="entete-site">
+
+        <nav class="conteneur barre-navigation" aria-label="Navigation principale">
+
+            <a class="marque" href="index.html">
+                Aymen<span>.</span>
+            </a>
+
+            <button
+                class="bouton-navigation"
+                type="button"
+                aria-label="Ouvrir le menu"
+                aria-controls="primary-navigation"
+                aria-expanded="false"
+            >
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+
+            <ul class="menu-navigation" id="primary-navigation">
+
+                <li><a href="index.html">Accueil</a></li>
+
+                <li><a href="apropos.html">À propos</a></li>
+
+                <li><a href="parcours.html">Parcours</a></li>
+
+                <li><a href="competences.html">Compétences</a></li>
+
+                <li><a href="experiences.html">Expériences</a></li>
+
+                <li>
+                    <a
+                        href="evenements.html"
+                        class="actif"
+                        aria-current="page"
+                    >
+                        Événements
+                    </a>
+                </li>
+
+                <li><a href="matieres.html">Matières</a></li>
+
+                <li><a href="passions.html">Passions</a></li>
+
+                <li><a href="projets.html">Projets</a></li>
+
+                <li><a href="quiz.html">Quiz</a></li>
+
+                <li><a href="temoignage.html">Témoignage</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+
+    <main>
+
+        <!-- ===================== BANNIÈRE ===================== -->
+
+        <section class="banniere-page">
+
+            <div class="conteneur">
+
+                <span class="fil-ariane">
+                    Accueil / Événements
+                </span>
+
+                <h1>Événements et activités</h1>
+
+                <p>
+                    Découvrez les événements, formations,
+                    ateliers et activités technologiques
+                    présentés dans mon parcours.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================== INTRODUCTION ===================== -->
+
+        <section class="section">
+
+            <div class="conteneur">
+
+                <header class="entete-section">
+
+                    <span class="petit-titre">
+                        Mon engagement
+                    </span>
+
+                    <h2>
+                        Événements et formations
+                    </h2>
+
+                    <p>
+                        Les événements et formations complémentaires
+                        permettent de découvrir de nouvelles technologies,
+                        de développer des compétences et d'échanger
+                        avec d'autres passionnés d'informatique.
+                    </p>
+
+                </header>
+
+
+                <!-- ===================== FILTRES ===================== -->
+
+                <div
+                    class="barre-filtres"
+                    role="group"
+                    aria-label="Filtrer les événements"
+                >
+
+                    <button
+                        class="bouton-filtre actif"
+                        type="button"
+                        data-event-filter
+                        data-filter="tous"
+                        aria-pressed="true"
+                    >
+                        Tous
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-event-filter
+                        data-filter="formations"
+                        aria-pressed="false"
+                    >
+                        Formations
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-event-filter
+                        data-filter="conferences"
+                        aria-pressed="false"
+                    >
+                        Conférences
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-event-filter
+                        data-filter="ateliers"
+                        aria-pressed="false"
+                    >
+                        Ateliers
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-event-filter
+                        data-filter="hackathons"
+                        aria-pressed="false"
+                    >
+                        Hackathons
+                    </button>
+
+                </div>
+
+
+                <!-- ===================== CARTES ===================== -->
+
+                <div class="grille grille-3">
+
+
+                    <!-- ===================== ÉVÉNEMENT 1 ===================== -->
+
+                    <article
+                        class="carte carte-evenement apparition"
+                        data-event-category="formations"
+                    >
+
+                        <div class="boite-icone">
+                            <i
+                                class="bi bi-mortarboard-fill"
+                                aria-hidden="true"
+                            ></i>
+                        </div>
+
+                        <span class="pastille">Formation</span>
+
+                        <h2>Événement universitaire</h2>
+
+                        <p class="infos-evenement">
+                            <span>Date : Information à confirmer</span>
+                            <span>Lieu : Information à confirmer</span>
+                            <span>Organisateur : Information à confirmer</span>
+                        </p>
+
+                        <p>
+                            Participation et description
+                            à confirmer avec Aymen.
+                        </p>
+
+                    </article>
+
+
+                    <!-- ===================== ÉVÉNEMENT 2 ===================== -->
+
+                    <article
+                        class="carte carte-evenement apparition"
+                        data-event-category="ateliers"
+                    >
+
+                        <div class="boite-icone">
+                            <i
+                                class="bi bi-tools"
+                                aria-hidden="true"
+                            ></i>
+                        </div>
+
+                        <span class="pastille">Atelier</span>
+
+                        <h2>Atelier technologique</h2>
+
+                        <p class="infos-evenement">
+                            <span>Date : Information à confirmer</span>
+                            <span>Lieu : Information à confirmer</span>
+                            <span>Organisateur : Information à confirmer</span>
+                        </p>
+
+                        <p>
+                            Atelier de découverte et de pratique
+                            des technologies informatiques.
+                            Participation à confirmer.
+                        </p>
+
+                    </article>
+
+
+                    <!-- ===================== ÉVÉNEMENT 3 ===================== -->
+
+                    <article
+                        class="carte carte-evenement apparition"
+                        data-event-category="formations"
+                    >
+
+                        <div class="boite-icone">
+                            <i
+                                class="bi bi-laptop"
+                                aria-hidden="true"
+                            ></i>
+                        </div>
+
+                        <span class="pastille">Formation</span>
+
+                        <h2>Formation professionnelle</h2>
+
+                        <p class="infos-evenement">
+                            <span>Date : Information à confirmer</span>
+                            <span>Lieu : Information à confirmer</span>
+                            <span>Organisateur : Information à confirmer</span>
+                        </p>
+
+                        <p>
+                            Formation permettant d'approfondir
+                            des connaissances techniques.
+                        </p>
+
+                    </article>
+
+
+                    <!-- ===================== ÉVÉNEMENT 4 ===================== -->
+
+                    <article
+                        class="carte carte-evenement apparition"
+                        data-event-category="conferences"
+                    >
+
+                        <div class="boite-icone">
+                            <i
+                                class="bi bi-mic-fill"
+                                aria-hidden="true"
+                            ></i>
+                        </div>
+
+                        <span class="pastille">Conférence</span>
+
+                        <h2>Conférence informatique</h2>
+
+                        <p class="infos-evenement">
+                            <span>Date : Information à confirmer</span>
+                            <span>Lieu : Information à confirmer</span>
+                            <span>Organisateur : Information à confirmer</span>
+                        </p>
+
+                        <p>
+                            Conférence consacrée aux nouvelles
+                            technologies et aux innovations
+                            dans le domaine informatique.
+                        </p>
+
+                    </article>
+
+
+                    <!-- ===================== ÉVÉNEMENT 5 ===================== -->
+
+                    <article
+                        class="carte carte-evenement apparition"
+                        data-event-category="hackathons"
+                    >
+
+                        <div class="boite-icone">
+                            <i
+                                class="bi bi-lightning-charge-fill"
+                                aria-hidden="true"
+                            ></i>
+                        </div>
+
+                        <span class="pastille">Hackathon</span>
+
+                        <h2>Hackathon</h2>
+
+                        <p class="infos-evenement">
+                            <span>Date : Information à confirmer</span>
+                            <span>Lieu : Information à confirmer</span>
+                            <span>Organisateur : Information à confirmer</span>
+                        </p>
+
+                        <p>
+                            Activité de programmation collaborative
+                            et de résolution de problèmes.
+                            Participation à confirmer.
+                        </p>
+
+                    </article>
+
+
+                    <!-- ===================== ÉVÉNEMENT 6 ===================== -->
+
+                    <article
+                        class="carte carte-evenement apparition"
+                        data-event-category="ateliers"
+                    >
+
+                        <div class="boite-icone">
+                            <i
+                                class="bi bi-people-fill"
+                                aria-hidden="true"
+                            ></i>
+                        </div>
+
+                        <span class="pastille">Atelier</span>
+
+                        <h2>Journée d'intégration</h2>
+
+                        <p class="infos-evenement">
+                            <span>Date : Information à confirmer</span>
+                            <span>Lieu : Information à confirmer</span>
+                            <span>Organisateur : Information à confirmer</span>
+                        </p>
+
+                        <p>
+                            Activité favorisant les échanges,
+                            la communication et l'intégration
+                            dans un environnement universitaire.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+
+    <footer class="pied-page">
+
+        <div class="conteneur">
+
+            <div class="grille-pied-page">
+
+                <div>
+
+                    <h2>Aymen Marrakchi</h2>
+
+                    <p>Étudiant en Génie informatique</p>
+
+                    <p>
+                        Institut International de Technologie · Tunisie
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Navigation rapide</h3>
+
+                    <div class="liens-pied-page">
+
+                        <a href="index.html">Accueil</a>
+
+                        <a href="apropos.html">À propos</a>
+
+                        <a href="parcours.html">Parcours</a>
+
+                        <a href="competences.html">Compétences</a>
+
+                        <a href="projets.html">Projets</a>
+
+                        <a href="contact.html">Contact</a>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Réseaux</h3>
+
+                    <div class="reseaux-pied-page">
+
+                        <a
+                            href="https://www.linkedin.com/in/aymen-marrakchi/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn d'Aymen Marrakchi"
+                        >
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+
+                        <a
+                            href="https://github.com/Aymen-Marrakchi"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title="GitHub"
+                            aria-label="Consulter le profil GitHub d'Aymen Marrakchi"
+                        >
+                            <i class="bi bi-github"></i>
+                        </a>
+
+                        <a
+                            href="mailto:marrakchiaymen1@gmail.com"
+                            title="E-mail"
+                            aria-label="Envoyer un e-mail à Aymen Marrakchi"
+                        >
+                            <i class="bi bi-envelope"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="droits-auteur">
+                © <span data-year></span>
+                Aymen Marrakchi. Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ===================== RETOUR EN HAUT ===================== -->
+
+    <button
+        class="retour-haut"
+        id="back-to-top"
+        type="button"
+        aria-label="Retour en haut"
+    >
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

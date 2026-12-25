@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="Projets Full Stack, gestion et automatisation intelligente d’Aymen Marrakchi."
+    >
+
+    <title>Projets | Aymen Marrakchi</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ==================================================
+         NAVIGATION
+    ================================================== -->
+
+    <header class="entete-site">
+
+        <nav class="conteneur barre-navigation" aria-label="Navigation principale">
+
+            <!-- Logo -->
+            <a class="marque" href="index.html">
+                Aymen<span>.</span>
+            </a>
+
+            <!-- Bouton menu mobile -->
+            <button
+                class="bouton-navigation"
+                type="button"
+                aria-label="Ouvrir le menu"
+                aria-controls="primary-navigation"
+                aria-expanded="false"
+            >
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+
+            <!-- Liens de navigation -->
+            <ul class="menu-navigation" id="primary-navigation">
+
+                <li>
+                    <a href="index.html">Accueil</a>
+                </li>
+
+                <li>
+                    <a href="apropos.html">À propos</a>
+                </li>
+
+                <li>
+                    <a href="parcours.html">Parcours</a>
+                </li>
+
+                <li>
+                    <a href="competences.html">Compétences</a>
+                </li>
+
+                <li>
+                    <a href="experiences.html">Expériences</a>
+                </li>
+
+                <li>
+                    <a href="evenements.html">Événements</a>
+                </li>
+
+                <li>
+                    <a href="matieres.html">Matières</a>
+                </li>
+
+                <li>
+                    <a href="passions.html">Passions</a>
+                </li>
+
+                <li>
+                    <a href="projets.html">Projets</a>
+                </li>
+
+                <li>
+                    <a href="quiz.html">Quiz</a>
+                </li>
+
+                <li>
+                    <a href="temoignage.html">Témoignage</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==================================================
+         CONTENU PRINCIPAL
+    ================================================== -->
+
+    <main>
+
+        <!-- ==============================================
+             EN-TÊTE DE LA PAGE
+        ============================================== -->
+
+        <section class="banniere-page">
+
+            <div class="conteneur">
+
+                <span class="fil-ariane">
+                    Accueil / Projets
+                </span>
+
+                <h1>Projets</h1>
+
+                <p>
+                    Exemples de projets et pistes de réalisation.
+                    Les liens externes seront renseignés lorsqu’ils
+                    seront disponibles.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             SECTION PROJETS
+        ============================================== -->
+
+        <section class="section">
+
+            <div class="conteneur">
+
+                <!-- ======================================
+                     FILTRES DES PROJETS
+                ====================================== -->
+
+                <div
+                    class="barre-filtres"
+                    role="group"
+                    aria-label="Filtrer les projets"
+                >
+
+                    <button
+                        class="bouton-filtre actif"
+                        type="button"
+                        data-project-filter
+                        data-filter="tous"
+                        aria-pressed="true"
+                    >
+                        Tous
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-project-filter
+                        data-filter="fullstack"
+                        aria-pressed="false"
+                    >
+                        Full Stack
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-project-filter
+                        data-filter="ia"
+                        aria-pressed="false"
+                    >
+                        Intelligence artificielle
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-project-filter
+                        data-filter="automatisation"
+                        aria-pressed="false"
+                    >
+                        Automatisation
+                    </button>
+
+                    <button
+                        class="bouton-filtre"
+                        type="button"
+                        data-project-filter
+                        data-filter="gestion"
+                        aria-pressed="false"
+                    >
+                        Gestion
+                    </button>
+
+                </div>
+
+
+                <!-- ======================================
+                     GRILLE DES PROJETS
+                ====================================== -->
+
+                <div class="grille grille-2">
+
+
+                    <!-- ==================================
+                         PROJET 1 : PLATEFORME ERP
+                    ================================== -->
+
+                    <article
+                        class="carte carte-projet apparition"
+                        data-project-category="gestion fullstack"
+                    >
+
+                        <!-- Image -->
+                        <div class="cadre-media">
+
+                            <img
+                                src="images/projets/erp-system.svg"
+                                alt="Illustration de la plateforme ERP"
+                            >
+
+                        </div>
+
+                        <!-- Contenu -->
+                        <div class="contenu-projet">
+
+                            <span class="pastille">
+                                Gestion / Full Stack
+                            </span>
+
+                            <h2>
+                                Plateforme ERP de gestion d’entreprise
+                            </h2>
+
+                            <p>
+                                Application permettant de centraliser
+                                et de gérer plusieurs activités
+                                d’une entreprise.
+                            </p>
+
+                            <p>
+                                <strong>Modules possibles :</strong>
+                            </p>
+
+                            <ul class="liste-points">
+
+                                <li>
+                                    Stock, ventes et achats
+                                </li>
+
+                                <li>
+                                    Logistique et finance
+                                </li>
+
+                                <li>
+                                    Tableaux de bord
+                                </li>
+
+                            </ul>
+
+                            <!-- Technologies -->
+                            <div class="liste-pastilles">
+
+                                <span class="pastille">Front-end</span>
+
+                                <span class="pastille">Back-end</span>
+
+                                <span class="pastille">REST API</span>
+
+                                <span class="pastille">SQL</span>
+
+                            </div>
+
+                            <!-- Boutons -->
+                            <div class="actions-projet">
+
+                                
+                               
+
+                                
+
+
+                            </div>
+
+                            <p
+                                class="message-lien-projet"
+                                aria-live="polite"
+                            ></p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ==================================
+                         PROJET 2 : AUTOMATISATION IA
+                    ================================== -->
+
+                    <article
+                        class="carte carte-projet apparition"
+                        data-project-category="ia automatisation"
+                    >
+
+                        <!-- Image -->
+                        <div class="cadre-media">
+
+                            <img
+                                src="images/projets/ai-automation-platform.svg"
+                                alt="Illustration de la plateforme d’automatisation des communications"
+                            >
+
+                        </div>
+
+                        <!-- Contenu -->
+                        <div class="contenu-projet">
+
+                            <span class="pastille">
+                                Intelligence artificielle / Automatisation
+                            </span>
+
+                            <h2>
+                                Plateforme intelligente
+                                d’automatisation des communications
+                            </h2>
+
+                            <p>
+                                Solution permettant d’automatiser
+                                le traitement des communications
+                                et des demandes provenant
+                                de différents services.
+                            </p>
+
+                            <p>
+                                <strong>Fonctionnalités possibles :</strong>
+                            </p>
+
+                            <ul class="liste-points">
+
+                                <li>
+                                    Intégrations Gmail, WhatsApp
+                                    et formulaires web
+                                </li>
+
+                                <li>
+                                    Classification intelligente
+                                    et tableau de bord
+                                </li>
+
+                                <li>
+                                    Workflows automatisés
+                                </li>
+
+                            </ul>
+
+                            <!-- Technologies -->
+                            <div class="liste-pastilles">
+
+                                <span class="pastille">n8n</span>
+
+                                <span class="pastille">GPT</span>
+
+                                <span class="pastille">API</span>
+
+                                <span class="pastille">Webhooks</span>
+
+                            </div>
+
+                            <!-- Boutons -->
+                            <div class="actions-projet">
+
+                               
+
+                                
+                            </div>
+
+                            <p
+                                class="message-lien-projet"
+                                aria-live="polite"
+                            ></p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ==================================
+                         PROJET 3 : AI CONTACT FORM
+                    ================================== -->
+
+                    <article
+                        class="carte carte-projet apparition"
+                        data-project-category="ia automatisation"
+                    >
+
+                        <!-- Image -->
+                        <div class="cadre-media">
+
+                            <img
+                                src="images/projets/contact-form-ai.svg"
+                                alt="Illustration du workflow intelligent de formulaire de contact"
+                            >
+
+                        </div>
+
+                        <!-- Contenu -->
+                        <div class="contenu-projet">
+
+                            <span class="pastille">
+                                Intelligence artificielle / Automatisation
+                            </span>
+
+                            <h2>
+                                AI Contact Form Workflow
+                            </h2>
+
+                            <p>
+                                Workflow intelligent permettant
+                                d’analyser et de classifier
+                                automatiquement les demandes
+                                envoyées depuis un formulaire
+                                de contact.
+                            </p>
+
+                            <p>
+                                <strong>Fonctionnalités possibles :</strong>
+                            </p>
+
+                            <ul class="liste-points">
+
+                                <li>
+                                    Classification des prospects
+                                </li>
+
+                                <li>
+                                    Llama et Groq API
+                                </li>
+
+                                <li>
+                                    Workflow et notification automatiques
+                                </li>
+
+                            </ul>
+
+                            <!-- Technologies -->
+                            <div class="liste-pastilles">
+
+                                <span class="pastille">Llama</span>
+
+                                <span class="pastille">Groq API</span>
+
+                                <span class="pastille">API</span>
+
+                                <span class="pastille">n8n</span>
+
+                            </div>
+
+                            <!-- Boutons -->
+                            <div class="actions-projet">
+
+                                
+
+                                
+                              
+
+                            </div>
+
+                            <p
+                                class="message-lien-projet"
+                                aria-live="polite"
+                            ></p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ==================================
+                         PROJET 4 : ANGULAR / SPRING BOOT
+                    ================================== -->
+
+                    <article
+                        class="carte carte-projet apparition"
+                        data-project-category="fullstack"
+                    >
+
+                        <!-- Image -->
+                        <div class="cadre-media">
+
+                            <img
+                                src="images/projets/angular-spring.svg"
+                                alt="Illustration de l’application Angular et Spring Boot"
+                            >
+
+                        </div>
+
+                        <!-- Contenu -->
+                        <div class="contenu-projet">
+
+                            <span class="pastille">
+                                Full Stack
+                            </span>
+
+                            <h2>
+                                Application Full Stack Angular
+                                et Spring Boot
+                            </h2>
+
+                            <p>
+                                Application web construite autour
+                                d’une architecture séparant
+                                le front-end, le back-end
+                                et la base de données.
+                            </p>
+
+                            <p>
+                                <strong>Fonctionnalités possibles :</strong>
+                            </p>
+
+                            <ul class="liste-points">
+
+                                <li>
+                                    Interface Angular
+                                    et Angular Material
+                                </li>
+
+                                <li>
+                                    Back-end Spring Boot
+                                    et API REST
+                                </li>
+
+                                <li>
+                                    Base relationnelle
+                                    et gestion des utilisateurs
+                                </li>
+
+                            </ul>
+
+                            <!-- Technologies -->
+                            <div class="liste-pastilles">
+
+                                <span class="pastille">Angular</span>
+
+                                <span class="pastille">Angular Material</span>
+
+                                <span class="pastille">Spring Boot</span>
+
+                                <span class="pastille">SQL</span>
+
+                            </div>
+
+                            <!-- Boutons -->
+                            <div class="actions-projet">
+
+
+                                
+
+                            </div>
+
+                            <p
+                                class="message-lien-projet"
+                                aria-live="polite"
+                            ></p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================
+         PIED DE PAGE
+    ================================================== -->
+
+    <footer class="pied-page">
+
+        <div class="conteneur">
+
+            <div class="grille-pied-page">
+
+                <!-- Informations -->
+                <div>
+
+                    <h2>Aymen Marrakchi</h2>
+
+                    <p>Étudiant en Génie informatique</p>
+
+                </div>
+
+                <!-- Navigation rapide -->
+                <div>
+
+                    <h3>Navigation rapide</h3>
+
+                    <div class="liens-pied-page">
+
+                        <a href="index.html">Accueil</a>
+
+                        <a href="apropos.html">À propos</a>
+
+                        <a href="parcours.html">Parcours</a>
+
+                        <a href="competences.html">Compétences</a>
+
+                        <a href="experiences.html">Expériences</a>
+
+                        <a href="contact.html">Contact</a>
+
+                    </div>
+
+                </div>
+
+                <!-- Réseaux sociaux -->
+                <div>
+
+                    <h3>Réseaux</h3>
+
+                    <div class="reseaux-pied-page">
+
+                        <a
+                            href="https://www.linkedin.com/in/aymen-marrakchi/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                        >
+                            <i
+                                class="bi bi-linkedin"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+
+                        <a
+                            href="https://github.com/Aymen-Marrakchi"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Consulter le profil GitHub d'Aymen Marrakchi"
+                            title="GitHub"
+                        >
+                            <i
+                                class="bi bi-github"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+
+                        <a
+                            href="mailto:marrakchiaymen1@gmail.com"
+                            aria-label="Envoyer un e-mail à Aymen Marrakchi"
+                            title="E-mail"
+                        >
+                            <i
+                                class="bi bi-envelope"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <p class="droits-auteur">
+                © <span data-year></span>
+                Aymen Marrakchi. Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==================================================
+         BOUTON RETOUR EN HAUT
+    ================================================== -->
+
+    <button
+        class="retour-haut"
+        id="back-to-top"
+        type="button"
+        aria-label="Retour en haut"
+    >
+        <i
+            class="bi bi-arrow-up"
+            aria-hidden="true"
+        ></i>
+    </button>
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

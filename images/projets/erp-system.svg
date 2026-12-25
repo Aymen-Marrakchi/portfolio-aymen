@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="70" r="190" fill="#06b6d4" opacity=".12"/>
+  <circle cx="80" cy="600" r="220" fill="#2563eb" opacity=".18"/>
+  <rect x="100" y="76" width="1000" height="478" rx="24" fill="#08111f" opacity=".72"/>
+  <rect x="100" y="76" width="1000" height="478" rx="24" fill="none" stroke="#93c5fd" stroke-opacity=".25" stroke-width="3"/>
+  <rect x="130" y="106" width="940" height="418" rx="14" fill="url(#panel)"/>
+  <rect x="130" y="106" width="185" height="418" rx="14" fill="#172554"/>
+  <circle cx="178" cy="150" r="17" fill="#06b6d4"/>
+  <rect x="205" y="140" width="72" height="10" rx="5" fill="#dbeafe" opacity=".95"/>
+  <g fill="#bfdbfe" opacity=".9">
+    <rect x="158" y="206" width="125" height="22" rx="11"/>
+    <rect x="158" y="251" width="125" height="22" rx="11"/>
+    <rect x="158" y="296" width="125" height="22" rx="11"/>
+    <rect x="158" y="341" width="125" height="22" rx="11"/>
+  </g>
+  <rect x="344" y="136" width="290" height="72" rx="12" fill="#eff6ff"/>
+  <rect x="656" y="136" width="180" height="72" rx="12" fill="#ecfeff"/>
+  <rect x="858" y="136" width="180" height="72" rx="12" fill="#f0fdf4"/>
+  <g fill="#1e293b">
+    <rect x="366" y="157" width="92" height="9" rx="4"/>
+    <rect x="678" y="157" width="72" height="9" rx="4"/>
+    <rect x="880" y="157" width="78" height="9" rx="4"/>
+  </g>
+  <g fill="#2563eb" opacity=".8">
+    <rect x="366" y="180" width="42" height="8" rx="4"/>
+    <rect x="678" y="180" width="48" height="8" rx="4"/>
+  </g>
+  <rect x="344" y="238" width="694" height="216" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g fill="#94a3b8">
+    <rect x="370" y="268" width="110" height="8" rx="4"/>
+    <rect x="370" y="308" width="95" height="8" rx="4"/>
+    <rect x="370" y="348" width="118" height="8" rx="4"/>
+  </g>
+  <polyline points="505,418 575,384 645,398 715,330 785,352 855,298 940,316" fill="none" stroke="#2563eb" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#2563eb">
+    <circle cx="505" cy="418" r="7"/><circle cx="575" cy="384" r="7"/><circle cx="645" cy="398" r="7"/>
+    <circle cx="715" cy="330" r="7"/><circle cx="785" cy="352" r="7"/><circle cx="855" cy="298" r="7"/><circle cx="940" cy="316" r="7"/>
+  </g>
+</svg>

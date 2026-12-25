@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulaire de contact de démonstration d’Aymen Marrakchi.">
+  <title>Contact | Aymen Marrakchi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete-site">
+    <nav class="conteneur barre-navigation" aria-label="Navigation principale">
+      <a class="marque" href="index.html">Aymen<span>.</span></a>
+      <button class="bouton-navigation" type="button" aria-label="Ouvrir le menu" aria-controls="primary-navigation" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      <ul class="menu-navigation" id="primary-navigation">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html">Expériences</a></li>
+        <li><a href="evenements.html">Événements</a></li>
+        <li><a href="matieres.html">Matières</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="temoignage.html">Témoignage</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="banniere-page">
+      <div class="conteneur">
+        <span class="fil-ariane">Accueil / Contact</span>
+        <h1>Me contacter</h1>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur disposition-contact">
+        <aside class="carte">
+          <h2>Restons en contact</h2>
+          <p>Vous pouvez me contacter par e-mail ou sur LinkedIn.</p>
+          <div class="groupe-vertical">
+            <div class="element-info"><strong><i class="bi bi-geo-alt" aria-hidden="true"></i> Localisation</strong>Tunisie</div>
+            <div class="element-info"><strong><i class="bi bi-envelope" aria-hidden="true"></i> Adresse e-mail</strong><a href="mailto:marrakchiaymen1@gmail.com">marrakchiaymen1@gmail.com</a></div>
+          </div>
+          
+          <div class="liens-sociaux">
+            <a href="https://www.linkedin.com/in/aymen-marrakchi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn d’Aymen"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/Aymen-Marrakchi" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="Consulter le profil GitHub d’Aymen Marrakchi"><i class="bi bi-github" aria-hidden="true"></i></a>
+          </div>
+        </aside>
+        <form class="carte" id="contact-form" novalidate>
+          <h2>Envoyer un message</h2>
+          <p class="description-formulaire">Complétez les champs ci-dessous. Votre message sera préparé dans Gmail.</p>
+          <p id="form-status" aria-live="polite"></p>
+          <div class="grille-formulaire">
+            <div class="champ-formulaire"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required aria-describedby="prenom-error"><span class="erreur-champ" id="prenom-error"></span></div>
+            <div class="champ-formulaire"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="family-name" required aria-describedby="nom-error"><span class="erreur-champ" id="nom-error"></span></div>
+            <div class="champ-formulaire pleine-largeur"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span class="erreur-champ" id="email-error"></span></div>
+            <div class="champ-formulaire pleine-largeur"><label for="sujet">Sujet</label><input id="sujet" name="sujet" required aria-describedby="sujet-error"><span class="erreur-champ" id="sujet-error"></span></div>
+            <div class="champ-formulaire pleine-largeur"><label for="message">Message</label><textarea id="message" name="message" required aria-describedby="message-error"></textarea><span class="erreur-champ" id="message-error"></span></div>
+            <div class="champ-formulaire pleine-largeur"><label class="ligne-case" for="consent"><input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error"><span>J’accepte que les informations saisies soient utilisées pour traiter cette demande de démonstration.</span></label><span class="erreur-champ" id="consent-error"></span></div>
+            <div class="champ-formulaire pleine-largeur"><button class="bouton bouton-principal" type="submit">Envoyer le message</button><p class="texte-discret">Gmail s’ouvrira avec votre message prêt à être envoyé.</p></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="pied-page">
+    <div class="conteneur">
+      <div class="grille-pied-page">
+        <div><h2>Aymen Marrakchi</h2><p>Étudiant en Génie informatique</p></div>
+        <div><h3>Navigation rapide</h3><div class="liens-pied-page"><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="experiences.html">Expériences</a><a href="projets.html">Projets</a></div></div>
+        <div>
+          <h3>Réseaux</h3>
+          <div class="reseaux-pied-page">
+            <a href="https://www.linkedin.com/in/aymen-marrakchi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/Aymen-Marrakchi" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="Consulter le profil GitHub d’Aymen Marrakchi"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <a href="mailto:marrakchiaymen1@gmail.com" aria-label="Envoyer un e-mail à Aymen"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="droits-auteur">© <span data-year></span> Aymen Marrakchi. Tous droits réservés.</p>
+    </div>
+  </footer>
+  <button class="retour-haut" id="back-to-top" type="button" aria-label="Retour en haut"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
